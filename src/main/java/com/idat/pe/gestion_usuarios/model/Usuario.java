@@ -19,6 +19,9 @@ public class Usuario {
         this.edad = edad;
     }
 
+    public Usuario() {
+    }
+
     public Integer getIduser() {
         return iduser;
     }

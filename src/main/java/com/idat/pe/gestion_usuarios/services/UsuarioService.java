@@ -3,9 +3,10 @@ package com.idat.pe.gestion_usuarios.services;
 import com.idat.pe.gestion_usuarios.model.Usuario;
 import com.idat.pe.gestion_usuarios.repository.UsuarioRepository;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
 
 import java.util.List;
-
+@Service
 public class UsuarioService implements UsuarioServiceImpl{
     @Autowired
     UsuarioRepository usuarioRepository;
